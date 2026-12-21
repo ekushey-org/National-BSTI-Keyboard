@@ -242,12 +242,12 @@ Your feedback will help improve the Bangla National (BSTI) keyboard experience o
 
 | Information | Details |
 |---|---|
-| Project Name | Bangla National (BSTI) Keyboard |
+| Project Name | National (BSTI) Keyboard |
 | Platform | Apple macOS |
 | Language | Bangla (বাংলা) |
 | Layout | National (BSTI) |
 | Character Encoding | Unicode |
 | Installer | macOS `.pkg` |
-| Repository | [GitHub](https://github.com/almamunhossen/Kiebord) |
+| Repository | [GitHub](https://github.com/ekushey-org/bangla-bsti-mobile/blob/main/README.md#-independent-vowel-input-methods) |
 
 **Developed for Bangla typing on macOS.**
