@@ -256,6 +256,4 @@ Your feedback will help improve the Bangla National (BSTI) keyboard experience o
 
 ## License
 
-This project is licensed under the **GNU General Public License v3.0**.
-
-See the [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.en.html) for the full license text.
+Released under the [MIT Licence](LICENSE). Adapted for canonical Unicode by [Ekushey](https://ekushey.org) based on **Bangladesh Standards and Testing Institution (BSTI) BDS 1738:2018**.
