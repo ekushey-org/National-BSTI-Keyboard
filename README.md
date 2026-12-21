@@ -251,3 +251,11 @@ Your feedback will help improve the Bangla National (BSTI) keyboard experience o
 | Repository | [GitHub](https://github.com/ekushey-org/bangla-bsti-mobile/blob/main/README.md#-independent-vowel-input-methods) |
 
 **Developed for Bangla typing on macOS.**
+
+---
+
+## License
+
+This project is licensed under the **GNU General Public License v3.0**.
+
+See the [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.en.html) for the full license text.
