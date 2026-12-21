@@ -41,7 +41,7 @@ Designed to provide a convenient and familiar Bangla typing experience on Apple 
 6. Select **Bangla National (BSTI)**.
 7. Switch between English and Bangla using the macOS Input menu.
 
-> **Note:** Replace `[⬇️ Download National BSTI Keyboard for macOS (.pkg)](https://github.com/ekushey-org/National-BSTI-Keyboard/raw/refs/heads/main/National_%28BSTI%29_Mac.pkg)` with the actual GitHub Release download URL after uploading the installer.
+> **Note:** Replace ## Download[ ⬇️ Download National BSTI Keyboard for macOS (.pkg)](https://github.com/ekushey-org/National-BSTI-Keyboard/raw/refs/heads/main/National_%28BSTI%29_Mac.pkg) with the actual GitHub Release download URL after uploading the installer.
 
 ---
 
