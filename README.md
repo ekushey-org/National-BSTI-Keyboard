@@ -256,4 +256,4 @@ Your feedback will help improve the Bangla National (BSTI) keyboard experience o
 
 ## License
 
-Released under the [MIT Licence](LICENSE). Adapted for canonical Unicode by [Ekushey](https://ekushey.org) based on **Bangladesh Standards and Testing Institution (BSTI) BDS 1738:2018**.
+Released under the [MIT Licence](LICENSE). Adapted/Mac for canonical Unicode by [Ekushey](https://ekushey.org) based on **Bangladesh Standards and Testing Institution (BSTI) BDS 1738:2018**.
